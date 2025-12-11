@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt&family=Roboto&display=swap');
+* {
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: white;
+    box-shadow: 2px 2px 20px rgba(90, 118, 253, 0.13);
+    line-height: 2rem;
+    width: 100%;
+}
+
+#navbarNavDropdown,
+.dropdown-menu,
+.submenu {
+    font-size: 15px !important;
+}
+
+.menu {
+    padding-right: 2rem;
+}
+
+
+/* ส่วนโลโก้ */
+
+.navbar-logo {
+    padding-left: 2rem;
+    text-decoration: none;
+}
+
+.go {
+    position: absolute;
+}
+
+.gt {
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-left: 2.5rem;
+}
+
+.lo {
+    position: absolute;
+    width: 15px;
+    height: 34px;
+    border: 2px solid #3685FB;
+    border-radius: 10.5px;
+    /* matrix=รวมทุก 2D
+    (scaleX(ความกว้างขององค์ประกอบ),
+    skewY(ลาด 2D ตามแนวแกน Y),skewX(ลาด 2D ตามแนวแกน X),
+    scaleY(กำหนดเปลี่ยนแปลงขนาด 2D, เปลี่ยนความสูงขององค์ประกอบ),
+    translateX(ย้ายองค์ประกอบตามแนวแกน X),translateY(ย้ายองค์ประกอบตามแนวแกน Y))  */
+    transform: matrix(0.7, 0.5, -0.5, 0.9, 3, -1);
+}
+
+.lt {
+    position: absolute;
+    width: 15px;
+    height: 34px;
+    margin-left: 15px;
+    border: 2px solid #3685FB;
+    border-radius: 10.5px;
+    /* matrix(scaleX(),skewY(),skewX(),scaleY(),translateX(),translateY())  */
+    transform: matrix(0.7, 0.5, -0.5, 0.9, 1, -1);
+}
+
+
+/* สิ้นสุดส่วนโลโก้ */
+
+.dropdown-menu li {
+    position: relative;
+}
+
+.menu a {
+    color: black;
+}
+
+.dropdown-menu .submenu {
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: -7px;
+}
+
+.dropdown-menu .submenu-left {
+    right: 100%;
+    left: auto;
+}
+
+.menu a:hover {
+    color: #3685FB !important;
+    transition: .5;
+    width: 100%;
+}
+
+.active {
+    color: #3685FB !important;
+}
+
+.dropdown-menu>li:hover>.submenu {
+    display: block;
+}

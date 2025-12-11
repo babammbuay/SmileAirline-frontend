@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt&family=Roboto&display=swap');
+* {
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container-footer {
+    background-color: #155CC6;
+	padding: 2rem ;
+}
+
+.row h5,.row a {
+    color: white;
+}
+
+.row h5 {
+    font-weight: bold;
+}
+
+.row a {
+    text-decoration: none;
+}
+
+.ul-footer {
+    list-style-type: none;
+	font-size: 16px;
+    color: white;
+}
+
+.ul-footer a:hover{
+    color: rgb(208, 208, 208);
+}
+
+
+

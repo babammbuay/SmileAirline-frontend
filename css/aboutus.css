@@ -1,0 +1,56 @@
+/* import google font */
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt&family=Roboto&display=swap');
+* {
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media only screen and (max-width: 592px) {
+    .ct2 {
+        margin: 3rem 1rem;
+        margin-left: 1rem;
+    }
+}
+
+@media only screen and (max-width: 375px) {
+    .ct2 {
+        margin: 3rem -5rem;
+        margin-left: 1rem;
+    }
+}
+
+.containner-aboutus {
+    background-color: #71AAFF;
+    padding-top: 80px;
+    padding-bottom: 70px;
+    text-align: center;
+    color: white;
+}
+
+.ct1 h3,
+.ct2 h3 {
+    font-weight: 600;
+}
+
+.container-contect-contact {
+    margin: 3rem 6rem;
+}
+
+.ct2 {
+    margin-top: 3rem;
+}
+
+.img-fluid {
+    margin: 1.5rem 0;
+}
+
+.ct2 .row {
+    margin-top: 1.5rem;
+}
+
+.ct2 .row h4 {
+    color: black;
+}

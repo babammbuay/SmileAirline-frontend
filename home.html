@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Icon-title -->
+    <link rel="icon" type="img/png" href="img/logo.png" >
+    <!-- Icon-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <!-- Style CSS -->
+    <link rel="stylesheet" href="css/navbar.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/home.css">
+    <!-- Bootstrap  --> 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-Zenh87qX5JnK2Jl0vWa8Ck2rdkQ2Bzep5IDxbcnCeuOxjzrPF/et3URy9Bv1WTRi" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3" crossorigin="anonymous"></script>
+    <title>หน้าแรก - SmileAirline</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-logo" href="#">
+                <div class="go">
+                    <div class="lo"></div>
+                    <div class="lt"></div>
+                </div>
+                <div class="gt">SmileAirline</div>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto menu">
+                    <li class="nav-item ">
+                        <a class="nav-link active" href="#">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">ข่าวสารและโปรโมชัน</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        บริการเสริม
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">โรงแรมและที่พัก</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">คำสั่งซื้อ</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">คำสั่งซื้อ-ตั๋วเครื่องบิน</a></li>
+                            <li><a class="dropdown-item" href="#">คำสั่งซื้อ-โรงแรม</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        บริการช่วยเหลือ
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">เกี่ยวกับเรา</a></li>
+                            <li><a class="dropdown-item" href="#">ติดต่อเรา</a></li>
+                            <li><a class="dropdown-item" href="#"> วิธีการจอง &#8883; </a>
+                                <ul class="submenu submenu-left dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">จองตั๋วเครื่องบิน</a></li>
+                                    <li><a class="dropdown-item" href="#">จองโรงแรม</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+   <div class="card border-0 rounded-0" style="background-image: url('img/imgview.png'); height: 100vh">
+        <div class="card-img-overlay">
+            <h1 class="card-title text-center mt-5 text-white ctt">ค้นหาจองเที่ยวบินของคุณได้อย่างง่ายดาย</h1>
+            <p class="card-text text-center mt-3 text-white ct">จองตั๋วเที่ยวบินของคุณภายในประเทศไทย</p>
+            <div class="row justify-content-center fmm mt-5">
+                <div class="card " style="width: 45rem; height: 20rem;">
+                    <div class="card-body">
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio1" value="onedr">
+                            <label class="form-check-label sl" for="inlineRadio1">เที่ยวเดียว</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="inlineRadioOptions" id="inlineRadio2" value="goback">
+                            <label class="form-check-label sl" for="inlineRadio2">ไป-กลับ</label>
+                        </div>
+                        <br>
+                        <label>เริ่มต้น</label>
+                        <select  class="form-select form-select-sm" aria-label=".form-select-sm example">
+                            <option selected hidden>เลือกจังหวัดเริ่มต้นของคุณ</option>
+                            <option value="1">กรุงเทพฯ - สุวรรณภูมิ (BKK)</option>
+                            <option value="2">กระบี่ (KBV)</option>
+                            <option value="3">ขอนแก่น (KKC)</option>
+                            <option value="4">แพร่ (PRH)</option>
+                            <option value="5">เลย (LOE)</option>
+                            <option value="6">ลำปาง (LPT)</option>
+                            <option value="7">สุราษฎร์ธานี (URT)</option>
+                        </select>
+
+                        <label>ปลายทาง</label>
+                        <select  class="form-select form-select-sm" aria-label=".form-select-sm example">
+                            <option selected hidden>เลือกจังหวัดปลายทางของคุณ</option>
+                            <option value="1">กรุงเทพฯ - สุวรรณภูมิ (BKK)</option>
+                            <option value="2">กระบี่ (KBV)</option>
+                            <option value="3">ขอนแก่น (KKC)</option>
+                            <option value="4">แพร่ (PRH)</option>
+                            <option value="5">เลย (LOE)</option>
+                            <option value="6">ลำปาง (LPT)</option>
+                            <option value="7">สุราษฎร์ธานี (URT)</option>
+                        </select>
+                        
+                        <div class="fwtc mb-4">
+                            <label>วันที่ออกเดินทาง</label>
+                            <input type="date" id="datego" name="date">
+
+                            <label>ผู้เดินทาง</label>
+                            <select  class="sl" name="tv">
+                                <option value="old">ผู้ใหญ่</option>
+                                <option value="young">เด็ก</option>
+                                <option value="baby">ทารก</option>
+                            </select>
+
+                            <label>จำนวน</label>
+                            <input type="number" id="amount" name="amount" min="0" max="9">
+                        </div>
+                        <div class="d-grid gap-2 row justify-content-center">
+                            <a href="# " class="btn btn-primary ">ค้นหาเที่ยวบิน</a>
+                        </div>
+                    </div>     
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="p-0 m-0 border-0 bd-example bd-example-row">
+        <div class="row justify-content-md-center  mx-5 my-5">
+            <h4 class="tth mb-5">ตั๋วเครื่องบินราคาถูก เส้นทางยอดนิยม</h4>
+            <div class="col-auto col-md-3 col-xl-4 mb-5">
+                <div class="card">
+                    <img src="img/phuget.png" class="img-hotel" alt="ภูเก็ต">
+                    <div class="card-body  ">
+                        <h5 class="card-title text-black ">ตั๋วเครื่องบินไปภูเก็ต</h5>
+                        <p class="text">ตั๋วเครื่องบินภูเก็ต หลากหลายสายการบิน  จองได้ราคาถูกกว่ากับทราวิซโก 
+                            บินสู่ท่าอากาศยานนานาชาติภูเก็ต เที่ยวสถานที่ท่องเที่ยวหลากหลายแห่งเกาะสวรรค์แห่งอันดามัน 
+                            ดำน้ำ ภายเรือ เล่นเซิร์ฟ และที่เที่ยวใกล้เคียง เกาะเฮ เกาะราชา อ่าวพังงา หมู่เกาะสุรินทร์ หรือ สิมิลัน ฯลฯ 
+                        </p>
+                        <a href="# " class="btn btn-primary ">รายละเอียดเพิ่มเติม</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-auto col-md-3 col-xl-4 mb-5">
+                <div class="card">
+                    <img src="img/cheingmai.png" class="card-img-top " alt="เที่ยวเชียงใหม่">
+                    <div class="card-body ">
+                        <h5 class="card-title text-black">ตั๋วเครื่องบินไปเชียงใหม่</h5>
+                        <p class="text">ตั๋วเครื่องบินกรุงเทพฯ - เชียงใหม่ หลากหลายสายการบิน จองได้ราคาถูกกว่ากับทราวิซโก 
+                            บินสู่ท่าอากาศยานนานาชาติเชียงใหม่ เที่ยวเชียงใหม่ ดอยสุเทพ ม่อนแจ่ม ดอยอินทนนท์ ทำบุญ แอ่วเหนือ กับที่เที่ยวเชียงใหม่หลากหลาย 
+                            ชิวชิวที่นิมมาน บริการประทับใจ กับตั๋วเครื่องบินเชียงใหม่ 
+                         </p>
+                        <a href="# " class="btn btn-primary ">รายละเอียดเพิ่มเติม</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-auto col-md-3 col-xl-4">
+                <div class="card">
+                    <img src="img/cheingray.png" class="card-img-top " alt="ดอยตุง-เชียงราย">
+                    <div class="card-body ">
+                        <h5 class="card-title text-black ">ตั๋วเครื่องบินไปเชียงราย</h5>
+                        <p class="text">ตั๋วเครื่องบินกรุงเทพฯ - เชียงราย ซื้อได้ราคาถูกกว่ากับหลากหลายสายการบิน 
+                            บินสู่ท่าอากาศยานแม่ฟ้าหลวง จ.เชียงราย พร้อมเพลิดเพลินกับสถานที่เที่ยวไฮไลท์ เช่น ล่องแม่น้ำกก 
+                            ช้อปปิ้งแม่สายฃ วัดร่องขุน ดอยตุง พร้อมกิจกรรมหลากหลายที่เชียงรายได้ตลอดปี
+                        </p>
+                        <a href="# " class="btn btn-primary ">รายละเอียดเพิ่มเติม</a>
+                    </div>
+                </div>
+            </div>
+        </div>    
+    </section>
+
+    <section class="p-0 m-0 border-0 bd-example bd-example-row">
+        <div class="row justify-content-md-center  mx-5 my-5">
+            <h4 class="tth mb-5">ข่าวสารและโปรโมชั่น</h4>
+            <div class="col-auto col-md-4 col-xl-6 mb-5 cd">
+                <a href="">
+                    <div class="card">
+                        <img src="img/news.png" class="card-img-top" alt="ข้อมูลข่าวสาร">
+                        <div class="card-body">
+                            <h5 class="card-title text-black">TOP อันดับสถานที่ท่องเที่ยวของเมืองไทยได้รับความนิยมมาก</h5>
+                            <p class="card-text"><small class="text-muted">SmileAirline</small></p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            <div class="col-auto col-md-4 col-xl-6 mb-5 cd">
+                <a href="">
+                    <div class="card">
+                        <img src="img/promo.png" class="card-img-top" alt="โปรโมชันแอร์เอเชียร์">
+                        <div class="card-body">
+                            <h5 class="card-title text-black">รวมโปรโมชั่นแอเอเชีย 2565 เดือนตุลาคมตั๋วเครื่องบินราคาถูก</h5>
+                            <p class="card-text"><small class="text-muted">SmileAirline</small></p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>     
+    
+    <div class="alert alert-primary text-black" role="alert" style="margin-bottom:0 ;">
+        <p class="mx-5 more"><strong>เส้นทางยอดนิยม :</strong> เที่ยวบินจาก Bangkok ถึง Chiang Mai  เที่ยวบินจาก Chiang Mai ถึง Bangkok  เที่ยวบินจาก Bangkok ถึง Hat Yai  เที่ยวบินจาก Hat Yai ถึง Bangkok  เที่ยวบินจาก Bangkok ถึง Phuket  
+        เที่ยวบินจาก Bangkok ถึง Udon Thani  เที่ยวบินจาก Bangkok ถึง Nakhon Si Thammarat  เที่ยวบินจาก Phuket ถึง Bangkok  เที่ยวบินจาก Bangkok ถึง Ubon Ratchathani 
+        เที่ยวบินจาก Bangkok ถึง Chiang Rai
+        </p>
+    </div>
+
+    <div class="p-0 m-0 border-0 bd-example bd-example-row ">
+        <div class="container-footer ">
+            <div class="row justify-content-md-center mx-5">
+                <!-- col<576px, md>=768px xl>=1200px -->
+                <div class="col-auto col-md-4 col-xl-3" style="padding-right: 0px; padding-left: 0px;">
+                    <h5>เว็บของเรา</h5>
+                    <ul class="ul-footer">
+                        <li>
+                            <a href="#">หน้าแรก</a>
+                        </li>
+                        <li>
+                            <a href="#">โปรโมชั่น</a>
+                        </li>
+                        <li>
+                            <a href="#">บริการเสริม</a>
+                        </li>
+                        <li>
+                            <a href="#">คำสั่งซื้อ</a>
+                        </li>
+                        <li>
+                            <a href="#">บริการช่วยเหลือ</a>
+                        </li>
+                    </ul>                
+                </div>
+                <!-- col<576px, md>=768px xl>=1200px -->
+                <div class="col-auto col-md-4 col-xl-3" style="padding-right: 0px; padding-left: 0px;">
+                    <h5>สนับสนุน</h5>
+                    <ul class="ul-footer">
+                        <li>
+                            <a href="#">ศูนย์ความช่วยเหลือ</a>
+                        </li>
+                        <li>
+                            <a href="#">เงื่อนไข & ข้อกำหนด</a>
+                        </li>
+                        <li>
+                            <a href="#">บริการเสริม</a>
+                        </li>
+                        <li>
+                            <a href="#">วิธีการจอง</a>
+                        </li>
+                        <li>
+                            <a href="#">คำถามที่พบบ่อย</a>
+                        </li>
+                    </ul>
+                </div>
+                <!-- col<576px, md>=768px xl>=1200px -->
+                <div class="col-auto col-md-4 col-xl-3" style="padding-right: 0px; padding-left: 0px;">
+                    <h5>ติดต่อเรา</h5>
+                    <ul class="ul-footer">
+                        <li><a href="#"><i class="fab fa-facebook-f">facebook</i></a></li>
+                        <li><a href="#"><i class="fab fa-twitter">twitter</i></a></li>
+                        <li><a href="#"><i class="fab fa-instagram">instagram</i></a></li>
+                        <li><a href="#"><i class="fab fa-linkedin-in">linkedin-in</i></a></li>
+                    </ul>   
+                </div>
+                <!-- col<576px, md>=768px xl>=1200px -->
+                <div class="col-auto col-md-4 col-xl-3" style="padding-right: 0px; padding-left: 0px;">
+                    <h5>SmileAirline</h5>
+                    <ul class="ul-footer">
+                        <li>
+                            3455 อาคารทีทีซี พาร์ค ชั้น 4 <br>
+                            ถนนพระราม 9 เขตสวนหลวง กรุงเทพมหานคร 10250Tax <br>
+                            ID : 0105547 
+                            Travel License : 11/10701
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+

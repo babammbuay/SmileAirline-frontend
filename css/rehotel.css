@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt&family=Roboto&display=swap');
+* {
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@media only screen and (max-width: 592px) {
+    .reserve-hotel {
+        background-color: white;
+        margin-top: 3rem;
+        border-radius: 6px;
+        padding: 2rem;
+        width: 80%;
+        margin-left: 0.5rem;
+        padding-bottom: 6rem;
+    }
+    .reserve {
+        background-color: white;
+        margin-top: 3rem;
+        border-radius: 6px;
+        padding: 2rem;
+        width: 80%;
+        margin-left: 0.5rem;
+        padding-bottom: 6rem;
+    }
+}
+
+
+/* @media only screen and (max-width: 592px) {
+    .reserve-hotel {
+        background-color: white;
+        width: 80%;
+        margin-left: 1.5rem;
+    }
+    .reservel {
+        background-color: white;
+        width: 80%;
+        margin-left: 1.5rem;
+    }
+} */
+
+@media only screen and (max-width: 1024px) {
+    .reserve-hotel {
+        background-color: white;
+        width: 69%;
+        margin-left: 1.5rem;
+    }
+    .reservel {
+        background-color: white;
+        width: 90%;
+        margin-left: 1.5rem;
+    }
+}
+
+.reserve-hotel {
+    background-color: white;
+    margin-top: 3.5rem;
+    border-radius: 10px;
+    padding: 2rem 5rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    padding-bottom: 3.5rem;
+    box-shadow: 2px 2px 20px rgba(90, 118, 253, 0.13);
+}
+
+.reserve-hotel h2,
+.reserve h2 {
+    font-weight: 600;
+    color: #2e2e2e;
+    margin: 1rem 0;
+}
+
+.reserve p {
+    font-weight: 600;
+    color: #ED991C;
+}
+
+.rh {
+    margin-top: 1rem;
+}
+
+.reserve {
+    background-color: white;
+    margin-top: 3rem;
+    border-radius: 10px;
+    padding: 2rem 5rem;
+    margin-left: 10rem;
+    margin-right: 10rem;
+    padding-bottom: 3.5rem;
+    box-shadow: 2px 2px 20px rgba(90, 118, 253, 0.13);
+    margin-bottom: 5rem;
+}

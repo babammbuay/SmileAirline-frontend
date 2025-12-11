@@ -1,0 +1,17 @@
+.tablee{
+    border: none;
+    width: fit-content;
+    margin-bottom: 5%;
+}
+.tablee tr th{
+    padding-right: 2rem;
+}
+.tablle{
+    border: none;
+    width: 100%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+.tablle tr td{
+    text-align: right;
+}

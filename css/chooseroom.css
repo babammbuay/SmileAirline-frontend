@@ -1,0 +1,61 @@
+/* import google font */
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt&family=Roboto&display=swap');
+* {
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.char {
+    text-align: center;
+}
+
+.char h1 {
+    font-weight: 600;
+    color: #302F2F;
+    margin-top: 3.2rem;
+}
+
+.char p {
+    margin-bottom: 3.2rem;
+}
+
+.card h5 {
+    font-weight: 600;
+}
+
+.card .text1 {
+    font-size: 14px;
+}
+
+.card .text1 span {
+    color: #A7A5A5;
+    font-size: 11px;
+}
+
+.card .text2 {
+    color: #22B18F;
+    font-size: 14px;
+}
+
+.card .text2 span {
+    color: #097C61;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.card .text3 {
+    font-size: 14px;
+}
+
+.card .text3 span {
+    color: #3783F5;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.card-body .btn {
+    width: 100%;
+}

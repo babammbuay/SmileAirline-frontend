@@ -1,0 +1,32 @@
+/* import google font */
+
+@import url('https://fonts.googleapis.com/css2?family=Prompt&family=Roboto&display=swap');
+* {
+    font-family: 'Prompt', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.btt{
+    padding:3px 285px;
+    text-align: center;
+    background-color:#2B7AF0 ;
+    text-decoration: none;
+    border-radius: 10px;
+}
+.btt:hover{
+    color: #dddddd;
+}
+.cd a:link{
+    color: #000000;
+}
+.more{
+    font-size: 0.5rem;
+}
+.containner-hotel {
+    background-color: #4285EA;
+    padding-top: 80px;
+    padding-bottom: 70px;
+    text-align: center;
+    color: white;
+}
